@@ -1,0 +1,7 @@
+{
+  "symbols.files.associations": {
+    "*.module.ts": "angular",
+    "*.controller.ts": "angular",
+    "*.service.ts": "angular",
+  }
+}
